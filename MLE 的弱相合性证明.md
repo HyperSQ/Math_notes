@@ -85,9 +85,11 @@ $$
 Cov(\nabla \ell)= I(\theta)
 $$
 由中心极限定理，
+
 $$
 \frac{\nabla\ell_n(\theta_0)}{\sqrt{n}}=\sqrt{n}\left(\frac{\nabla\ell_n(\theta_0)}{n}-0\right)\xrightarrow{L}\mathcal{N}(0,I(\theta_0))
 $$
+
 由强大数律，
 $$
 \frac{1}{n}\nabla^2\ell_n(\theta_0)\rightarrow-I(\theta_0)\quad a.s.
